@@ -1,5 +1,6 @@
 # Snake Game
--
+--Serpent Run is a classic, grid-based arcade game developed using vanilla JavaScript, HTML, and CSS. It offers a nostalgic yet challenging experience where the player controls a growing snake, navigating a bounded arena to consume food and increase score, all while avoiding collisions with the walls and its own tail.
+
 
 ## Table of contents
 
